@@ -1,0 +1,61 @@
+<!DOCTYPE html> <!-- Δηλώνει ότι το έγγραφο είναι HTML5 -->
+<html lang="en"> <!-- Η γλώσσα του εγγράφου είναι Αγγλικά -->
+  <head>
+    <meta charset="UTF-8"> <!-- Υποστήριξη ελληνικών και άλλων χαρακτήρων -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Χρήσιμο για κινητά: λέει στη σελίδα να προσαρμόζεται στη συσκευή -->
+
+    <title>Sign In and Sign Up Form</title> <!-- Τίτλος στο tab του browser -->
+
+    <link rel="stylesheet" href="style.css"> 
+    <!-- Συνδέει το CSS αρχείο με τη σελίδα -->
+
+    <!-- Εισάγει το FontAwesome για να μπορείς να χρησιμοποιήσεις icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  </head>
+
+  <body>
+    <!-- Το κύριο container που καλύπτει όλη τη σελίδα -->
+    <div class="container">
+
+      <!-- Ειδικό κουτί που θα κρατάει τη φόρμα -->
+      <div class="form-box">
+        <h1 id="title">Sign Up</h1> <!-- Τίτλος της φόρμας -->
+
+        <form> <!-- Έναρξη φόρμας -->
+            <div class="input-group"> <!-- Ομαδοποίηση όλων των input fields -->
+
+              <!-- Πεδίο για όνομα -->
+              <div class="input-field" id="nameField">
+                <i class="fa-solid fa-user"></i> <!-- Εικονίδιο χρήστη -->
+                <input type="text" placeholder="Name"> <!-- Πεδίο κειμένου -->
+              </div>
+
+              <!-- Πεδίο για email -->
+              <div class="input-field">
+                <i class="fa-solid fa-envelope"></i> <!-- Εικονίδιο φακέλου -->
+                <input type="email" placeholder="Email"> <!-- Πεδίο email -->
+              </div>
+
+              <!-- Πεδίο για κωδικό -->
+              <div class="input-field">
+                <i class="fa-solid fa-lock"></i> <!-- Εικονίδιο κλειδαριάς -->
+                <input type="password" placeholder="Password"> <!-- Πεδίο password -->
+              </div>
+              <p>Lost Password <a herf="#">Click here!</a></p>
+
+            </div> <!-- Τέλος input-group -->
+            <div class="btn-field">
+              <button type="button" id="signupBtn">Sign up</button>
+              <button type="button" id="signinBtn" class="disable">Sign in</button>
+            </div>
+        </form>
+      </div> <!-- Τέλος form-box -->
+    </div> <!-- Τέλος container -->
+
+    <script src="script.js"></script> 
+    <!-- Εισαγωγή δικού σου JavaScript αρχείου -->
+  </body>
+</html>
